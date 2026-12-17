@@ -14,11 +14,7 @@ import '../components/GrampsjsIcon.js'
 import {GrampsjsView} from './GrampsjsView.js'
 import {GrampsjsStaleDataMixin} from '../mixins/GrampsjsStaleDataMixin.js'
 import {changeIcons, countChanges} from './GrampsjsViewRevisions.js'
-import {
-  REVIEWS_URL,
-  markReviewed,
-  openRevisionFromReviews,
-} from '../reviews.js'
+import {REVIEWS_URL, markReviewed, openRevisionFromReviews} from '../reviews.js'
 import {fireEvent} from '../util.js'
 
 // The roles whose changes are listed, as the API's max_role
