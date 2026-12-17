@@ -138,12 +138,12 @@ export class GrampsjsChromosomeBrowser extends GrampsjsAppStateMixin(
         }
 
         span.total {
-          margin-left: 6px;
+          margin-inline-start: 6px;
           color: var(--grampsjs-text-secondary-color);
         }
 
         div.members {
-          margin-left: 19px;
+          margin-inline-start: 19px;
           color: var(--grampsjs-text-secondary-color);
         }
 
@@ -163,7 +163,7 @@ export class GrampsjsChromosomeBrowser extends GrampsjsAppStateMixin(
           box-sizing: border-box;
           border: 1px solid;
           border-radius: 3px;
-          margin-right: 8px;
+          margin-inline-end: 8px;
         }
 
         @keyframes pulse {

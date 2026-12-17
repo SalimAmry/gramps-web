@@ -48,7 +48,7 @@ class GrampsjsNotificationMenu extends GrampsjsAppStateMixin(LitElement) {
         .badge {
           position: absolute;
           top: 6px;
-          right: 4px;
+          inset-inline-end: 4px;
           min-width: 18px;
           height: 18px;
           padding: 0 4px;

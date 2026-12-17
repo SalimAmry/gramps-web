@@ -34,24 +34,26 @@ class GrampsjsChatPrompt extends GrampsjsAppStateMixin(LitElement) {
         md-filled-icon-button.send {
           --md-filled-icon-button-container-color: var(--md-sys-color-primary);
           position: relative;
-          margin-left: 16px;
+          margin-inline-start: 16px;
           margin-top: 9px;
           margin-bottom: 9px;
-          margin-right: 0;
+          margin-inline-end: 0;
           --md-filled-icon-button-icon-size: 22px;
           --md-filled-icon-button-state-layer-height: 66px;
           --md-filled-icon-button-state-layer-width: 66px;
         }
 
         md-icon-button.attach {
-          margin: 0 8px 8px 0;
+          margin-block: 0 8px;
+          margin-inline: 0 8px;
         }
 
         .images {
           display: flex;
           flex-wrap: wrap;
           gap: 12px;
-          margin: 0 0 16px 48px;
+          margin-block: 0 16px;
+          margin-inline: 48px 0;
         }
 
         .image {
@@ -71,7 +73,7 @@ class GrampsjsChatPrompt extends GrampsjsAppStateMixin(LitElement) {
         .image button {
           position: absolute;
           top: -8px;
-          right: -8px;
+          inset-inline-end: -8px;
           width: 24px;
           height: 24px;
           padding: 0;

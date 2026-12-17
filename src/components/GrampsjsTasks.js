@@ -56,7 +56,7 @@ class GrampsjsTasks extends GrampsjsAppStateMixin(LitElement) {
           align-items: center;
           width: 100%;
           box-sizing: border-box;
-          padding-left: 10px;
+          padding-inline-start: 10px;
           gap: 8px;
         }
 
@@ -104,14 +104,15 @@ class GrampsjsTasks extends GrampsjsAppStateMixin(LitElement) {
         }
 
         .status-icon > grampsjs-icon {
-          margin-right: 12px;
+          margin-inline-end: 12px;
         }
 
         /* the icon stays where it is without the button, and the button
         doesn't make the row taller */
         .status-icon md-icon-button {
           --md-icon-button-icon-size: 20px;
-          margin: -10px 0 -10px -10px;
+          margin-block: -10px -10px;
+          margin-inline: -10px 0;
         }
 
         .title {
@@ -119,7 +120,7 @@ class GrampsjsTasks extends GrampsjsAppStateMixin(LitElement) {
           overflow-wrap: break-word;
           height: 100%;
           width: 100%;
-          padding-right: 8px;
+          padding-inline-end: 8px;
           flex: auto;
           word-wrap: break-word;
           hyphens: auto;
@@ -135,7 +136,8 @@ class GrampsjsTasks extends GrampsjsAppStateMixin(LitElement) {
           flex-wrap: wrap;
           gap: 12px 24px;
           /* the select-all checkbox lines up with the checkboxes of the rows */
-          padding: 6px 4px 6px 10px;
+          padding-block: 6px 6px;
+          padding-inline: 10px 4px;
           margin-top: 8px;
         }
 
@@ -163,17 +165,17 @@ class GrampsjsTasks extends GrampsjsAppStateMixin(LitElement) {
         }
 
         .prio-icon grampsjs-icon {
-          padding-left: 8px;
+          padding-inline-start: 8px;
           position: relative;
           top: 2px;
         }
 
         grampsjs-tag-chips {
-          margin-left: 1em;
+          margin-inline-start: 1em;
         }
 
         .task-meta {
-          padding-right: 8px;
+          padding-inline-end: 8px;
         }
 
         .sort-control md-filled-select {

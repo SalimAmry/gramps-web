@@ -54,7 +54,8 @@ class GrampsjsAppBar extends GrampsjsAppStateMixin(LitElement) {
           gap: 4px;
           box-sizing: border-box;
           height: var(--grampsjs-app-bar-height, 64px);
-          padding: 0 8px 0 16px;
+          padding-block: 0 0;
+          padding-inline: 16px 8px;
           background-color: var(--grampsjs-top-app-bar-background-color);
           /* the icons; the title has the bar's font colour */
           color: var(--md-sys-color-on-surface-variant);
@@ -66,7 +67,7 @@ class GrampsjsAppBar extends GrampsjsAppStateMixin(LitElement) {
         }
 
         header.menu {
-          padding-left: 8px;
+          padding-inline-start: 8px;
         }
 
         /* very narrow screens: smaller buttons, closer together, leave the
@@ -83,14 +84,14 @@ class GrampsjsAppBar extends GrampsjsAppStateMixin(LitElement) {
           }
 
           header .title {
-            margin-right: 4px;
+            margin-inline-end: 4px;
           }
         }
 
         header.edit {
           background-color: var(--mdc-theme-secondary);
           color: var(--mdc-theme-on-secondary);
-          padding-left: 8px;
+          padding-inline-start: 8px;
         }
 
         .title {
@@ -99,7 +100,8 @@ class GrampsjsAppBar extends GrampsjsAppStateMixin(LitElement) {
           display: flex;
           align-items: center;
           gap: 6px;
-          margin: 0 8px 0 24px;
+          margin-block: 0 0;
+          margin-inline: 24px 8px;
           white-space: nowrap;
           font-family: var(--grampsjs-heading-font-family);
           font-size: 18px;
@@ -152,7 +154,7 @@ class GrampsjsAppBar extends GrampsjsAppStateMixin(LitElement) {
 
         header.menu .title,
         header.edit .title {
-          margin-left: 4px;
+          margin-inline-start: 4px;
         }
 
         .spacer {
@@ -162,17 +164,17 @@ class GrampsjsAppBar extends GrampsjsAppStateMixin(LitElement) {
         grampsjs-search-box {
           flex: 0 3 360px;
           min-width: 160px;
-          margin-right: 8px;
+          margin-inline-end: 8px;
         }
 
         /* on small screens, the search field takes the whole bar */
         header.searching grampsjs-search-box {
           flex: 1 1 auto;
-          margin-right: 4px;
+          margin-inline-end: 4px;
         }
 
         md-filled-button.save {
-          margin-left: 12px;
+          margin-inline-start: 12px;
           --md-filled-button-container-color: var(--mdc-theme-on-secondary);
           --md-filled-button-label-text-color: var(--mdc-theme-secondary);
           --md-filled-button-hover-label-text-color: var(--mdc-theme-secondary);
@@ -217,8 +219,8 @@ class GrampsjsAppBar extends GrampsjsAppStateMixin(LitElement) {
 
         md-linear-progress {
           position: absolute;
-          left: 0;
-          right: 0;
+          inset-inline-start: 0;
+          inset-inline-end: 0;
           top: 0;
           visibility: hidden;
           --md-linear-progress-active-indicator-color: var(

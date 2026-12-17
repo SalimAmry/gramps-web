@@ -119,7 +119,7 @@ export class GrampsjsWikidataBuildingBox extends GrampsjsAppStateMixin(
 
         .links {
           display: flex;
-          margin-left: auto;
+          margin-inline-start: auto;
         }
       `,
     ]

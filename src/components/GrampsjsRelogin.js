@@ -23,7 +23,7 @@ class GrampsjsRelogin extends GrampsjsAppStateMixin(LitElement) {
         }
 
         md-filled-text-field {
-          margin-right: 8px;
+          margin-inline-end: 8px;
           margin-bottom: 12px;
         }
 

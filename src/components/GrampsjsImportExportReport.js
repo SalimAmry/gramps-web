@@ -63,7 +63,7 @@ export class GrampsjsImportExportReport extends GrampsjsAppStateMixin(
 
         .actions {
           display: flex;
-          margin-left: auto;
+          margin-inline-start: auto;
         }
 
         summary {

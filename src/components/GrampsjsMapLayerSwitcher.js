@@ -49,7 +49,7 @@ class GrampsjsMapLayerSwitcher extends GrampsjsAppStateMixin(LitElement) {
         .dot {
           position: absolute;
           top: 5px;
-          right: 5px;
+          inset-inline-end: 5px;
           width: 8px;
           height: 8px;
           border-radius: 50%;
@@ -67,7 +67,7 @@ class GrampsjsMapLayerSwitcher extends GrampsjsAppStateMixin(LitElement) {
         #panel {
           position: absolute;
           bottom: calc(100% + 8px);
-          left: 0;
+          inset-inline-start: 0;
           width: 300px;
           max-height: calc(100vh - 260px);
           overflow-y: auto;
@@ -95,7 +95,7 @@ class GrampsjsMapLayerSwitcher extends GrampsjsAppStateMixin(LitElement) {
           color: inherit;
           font: inherit;
           cursor: pointer;
-          text-align: left;
+          text-align: start;
         }
 
         .style-card:hover {
@@ -194,7 +194,8 @@ class GrampsjsMapLayerSwitcher extends GrampsjsAppStateMixin(LitElement) {
           align-items: center;
           gap: 8px;
           margin-top: -8px;
-          padding: 0 0 4px 52px;
+          padding-block: 0 4px;
+          padding-inline: 52px 0;
         }
 
         .opacity grampsjs-icon {
@@ -225,8 +226,8 @@ class GrampsjsMapLayerSwitcher extends GrampsjsAppStateMixin(LitElement) {
         @media (max-width: 512px) {
           #panel {
             position: fixed;
-            left: 8px;
-            right: 8px;
+            inset-inline-start: 8px;
+            inset-inline-end: 8px;
             bottom: 8px;
             width: auto;
             max-height: 70vh;

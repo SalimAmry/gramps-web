@@ -26,7 +26,7 @@ export class GrampsjsBlogPostPreview extends GrampsjsAppStateMixin(LitElement) {
         #image {
           width: 170px;
           flex-shrink: 0;
-          text-align: right;
+          text-align: end;
         }
 
         #note {

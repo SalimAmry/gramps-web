@@ -107,7 +107,7 @@ export class GrampsjsViewMediaObjects extends GrampsjsViewObjectsBase {
         .tile-check {
           position: absolute;
           top: 6px;
-          left: 6px;
+          inset-inline-start: 6px;
           display: flex;
           border-radius: 4px;
           background-color: var(--grampsjs-color-shade-255);

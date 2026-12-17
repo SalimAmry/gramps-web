@@ -39,7 +39,7 @@ export class GrampsjsViewMediaLightbox extends GrampsjsView {
           font-weight: var(--grampsjs-font-weight-body);
           font-family: var(--grampsjs-body-font-family);
           color: var(--grampsjs-body-font-color);
-          padding-left: 0.8em;
+          padding-inline-start: 0.8em;
         }
 
         .zoom-wrapper {
@@ -66,7 +66,7 @@ export class GrampsjsViewMediaLightbox extends GrampsjsView {
         .pdf-badge {
           position: absolute;
           top: 8px;
-          left: 8px;
+          inset-inline-start: 8px;
           display: inline-flex;
           align-items: center;
           gap: 4px;
@@ -81,8 +81,8 @@ export class GrampsjsViewMediaLightbox extends GrampsjsView {
         }
 
         object > p {
-          margin-left: 2em;
-          margin-right: 2em;
+          margin-inline-start: 2em;
+          margin-inline-end: 2em;
           text-align: center;
         }
       `,

@@ -22,7 +22,7 @@ export class GrampsjsViewNewBlogPost extends GrampsjsView {
         }
 
         p.right {
-          text-align: right;
+          text-align: end;
         }
       `,
     ]

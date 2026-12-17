@@ -76,7 +76,7 @@ export class GrampsjsMediaObject extends GrampsjsObject {
         }
 
         .controls grampsjs-form-select-object {
-          margin-right: 8px;
+          margin-inline-end: 8px;
         }
 
         .hidden {
@@ -90,9 +90,9 @@ export class GrampsjsMediaObject extends GrampsjsObject {
         }
 
         .close-icon {
-          float: right;
+          float: inline-end;
           size: 12px;
-          margin-right: -0.5em;
+          margin-inline-end: -0.5em;
           margin-top: -0.5em;
           --grampsjs-icon-button-color: var(--mdc-theme-primary);
         }

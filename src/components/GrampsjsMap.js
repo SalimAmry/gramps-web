@@ -193,7 +193,7 @@ class GrampsjsMap extends GrampsjsAppStateMixin(LitElement) {
         /* Out of the flow, so the switcher adds no height below the map. */
         .map-layerswitcher {
           position: absolute;
-          left: 10px;
+          inset-inline-start: 10px;
           bottom: 10px;
           z-index: 1;
         }
@@ -202,7 +202,7 @@ class GrampsjsMap extends GrampsjsAppStateMixin(LitElement) {
           border-radius: 12px !important;
         }
         .maplibregl-ctrl-bottom-right {
-          right: 8px;
+          inset-inline-end: 8px;
         }
         .grampsjs-place-tooltip .maplibregl-popup-content {
           padding: 4px 12px;

@@ -88,15 +88,15 @@ export class GrampsjsViewRevision extends GrampsjsView {
 
           #left {
             width: calc(50% - 20px);
-            margin-right: 40px;
-            margin-left: 0px;
-            float: left;
+            margin-inline-end: 40px;
+            margin-inline-start: 0px;
+            float: inline-start;
           }
 
           #right {
             width: calc(50% - 20px);
             margin: 0;
-            float: left;
+            float: inline-start;
             margin-top: 0px;
           }
         }

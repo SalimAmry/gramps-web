@@ -25,7 +25,7 @@ export class GrampsjsChatPermissions extends GrampsjsConnectedComponent {
         }
 
         .margin-left {
-          margin-left: 1em;
+          margin-inline-start: 1em;
         }
 
         .hidden {

@@ -25,7 +25,7 @@ export class GrampsjsSysinfo extends GrampsjsAppStateMixin(LitElement) {
 
         div.copy md-icon-button {
           --md-icon-button-icon-size: 16px;
-          float: right;
+          float: inline-end;
         }
       `,
     ]

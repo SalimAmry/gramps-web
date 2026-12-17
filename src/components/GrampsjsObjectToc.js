@@ -24,7 +24,7 @@ export class GrampsjsObjectToc extends GrampsjsAppStateMixin(LitElement) {
         }
 
         h3 {
-          margin-left: 14px;
+          margin-inline-start: 14px;
           margin-bottom: 12px;
           margin-top: 0;
           font-size: 16px;

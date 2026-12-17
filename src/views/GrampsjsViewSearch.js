@@ -54,15 +54,15 @@ export class GrampsjsViewSearch extends GrampsjsView {
         }
 
         md-outlined-text-field#search-field grampsjs-icon[slot='leading-icon'] {
-          margin-left: 8px;
+          margin-inline-start: 8px;
         }
 
         md-outlined-text-field#search-field md-icon-button {
-          margin-right: 8px;
+          margin-inline-end: 8px;
         }
 
         grampsjs-button-toggle {
-          margin-right: 0.35em;
+          margin-inline-end: 0.35em;
           margin-bottom: 0.35em;
           display: inline-block;
         }
@@ -71,7 +71,8 @@ export class GrampsjsViewSearch extends GrampsjsView {
         p.result-count {
           font-size: 14px;
           color: var(--grampsjs-text-secondary-color);
-          margin: 24px 0 8px 16px;
+          margin-block: 24px 8px;
+          margin-inline: 16px 0;
         }
       `,
     ]

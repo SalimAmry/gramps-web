@@ -22,7 +22,7 @@ export class GrampsjsViewNewObject extends GrampsjsNewObjectTagsMixin(
         }
 
         p.right {
-          text-align: right;
+          text-align: end;
         }
 
         h3 {

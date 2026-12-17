@@ -21,7 +21,8 @@ export class GrampsjsDocButton extends GrampsjsAppStateMixin(LitElement) {
           display: block;
           white-space: normal;
           /* the button's padding lines its label up with the text above */
-          margin: 0.4em 0 -0.4em -12px;
+          margin-block: 0.4em -0.4em;
+          margin-inline: -12px 0;
         }
       `,
     ]

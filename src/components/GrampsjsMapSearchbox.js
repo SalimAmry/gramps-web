@@ -44,7 +44,7 @@ class GrampsjsMapSearchbox extends GrampsjsAppStateMixin(LitElement) {
       css`
         #container {
           position: absolute;
-          left: 20px;
+          inset-inline-start: 20px;
           top: 90px;
           z-index: 999;
           width: 380px;
@@ -60,7 +60,8 @@ class GrampsjsMapSearchbox extends GrampsjsAppStateMixin(LitElement) {
             0 1px 2px rgba(0, 0, 0, 0.08);
           display: flex;
           align-items: center;
-          padding: 0 4px 0 16px;
+          padding-block: 0 0;
+          padding-inline: 16px 4px;
           height: 48px;
           gap: 4px;
         }
@@ -157,7 +158,7 @@ class GrampsjsMapSearchbox extends GrampsjsAppStateMixin(LitElement) {
         .filter-dot {
           position: absolute;
           top: 9px;
-          right: 9px;
+          inset-inline-end: 9px;
           width: 8px;
           height: 8px;
           border-radius: 50%;
@@ -169,7 +170,7 @@ class GrampsjsMapSearchbox extends GrampsjsAppStateMixin(LitElement) {
           flex: none;
           font-size: 15px;
           line-height: 1;
-          margin-left: 2px;
+          margin-inline-start: 2px;
           opacity: 0.7;
         }
 
@@ -197,7 +198,7 @@ class GrampsjsMapSearchbox extends GrampsjsAppStateMixin(LitElement) {
         .attribution {
           font-size: 0.8em;
           color: var(--md-sys-color-on-surface-variant);
-          text-align: right;
+          text-align: end;
           padding: 6px 16px 10px;
           opacity: 0.6;
         }
@@ -222,8 +223,8 @@ class GrampsjsMapSearchbox extends GrampsjsAppStateMixin(LitElement) {
 
         @media (max-width: 512px) {
           #container {
-            left: 12px;
-            right: 12px;
+            inset-inline-start: 12px;
+            inset-inline-end: 12px;
             top: 68px;
             width: auto;
             z-index: 4;

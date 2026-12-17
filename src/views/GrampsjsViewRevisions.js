@@ -179,7 +179,7 @@ export class GrampsjsViewRevisions extends GrampsjsStaleDataMixin(
 
         .counter {
           position: absolute;
-          right: -8px;
+          inset-inline-end: -8px;
           top: -6px;
           color: var(--grampsjs-color-icon);
           font-size: 11px;

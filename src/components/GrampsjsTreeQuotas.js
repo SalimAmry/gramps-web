@@ -30,7 +30,7 @@ export class GrampsjsTreeQuotas extends GrampsjsConnectedComponent {
         div.progress {
           max-width: 100px;
           height: 20px;
-          margin-left: 20px;
+          margin-inline-start: 20px;
         }
 
         th,
@@ -40,15 +40,15 @@ export class GrampsjsTreeQuotas extends GrampsjsConnectedComponent {
           height: 20px;
           padding-bottom: 10px;
           padding-top: 10px;
-          padding-right: 25px;
-          padding-left: 0;
-          text-align: left;
+          padding-inline-end: 25px;
+          padding-inline-start: 0;
+          text-align: start;
         }
 
         th {
           font-weight: 450;
           color: var(--grampsjs-text-secondary-color);
-          text-align: right;
+          text-align: end;
         }
 
         td.progress {

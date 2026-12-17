@@ -33,7 +33,7 @@ export class GrampsjsMediaStatus extends GrampsjsConnectedComponent {
 
         .inline {
           display: inline-block;
-          margin-right: 1em;
+          margin-inline-end: 1em;
         }
 
         .path {

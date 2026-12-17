@@ -35,7 +35,8 @@ class GrampsjsSnackbar extends GrampsjsAppStateMixin(LitElement) {
           display: flex;
           align-items: center;
           gap: 4px;
-          padding: 4px 8px 4px 16px;
+          padding-block: 4px 4px;
+          padding-inline: 16px 8px;
           border: none;
           border-radius: 4px;
           background-color: var(--md-sys-color-inverse-surface);
@@ -96,12 +97,13 @@ class GrampsjsSnackbar extends GrampsjsAppStateMixin(LitElement) {
         .label {
           flex: 1;
           min-width: 0;
-          padding: 10px 8px 10px 0;
+          padding-block: 10px 10px;
+          padding-inline: 0 8px;
           overflow-wrap: anywhere;
         }
 
         .surface.no-buttons .label {
-          padding-right: 8px;
+          padding-inline-end: 8px;
         }
 
         md-text-button {

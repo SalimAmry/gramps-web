@@ -46,7 +46,7 @@ export class GrampsjsObjectForm extends GrampsjsAppStateMixin(LitElement) {
         }
 
         p.right {
-          text-align: right;
+          text-align: end;
         }
 
         .hide {

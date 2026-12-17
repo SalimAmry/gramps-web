@@ -50,7 +50,7 @@ export class GrampsjsPillToggle extends GrampsjsAppStateMixin(LitElement) {
         }
 
         button + button {
-          border-left: 1px solid
+          border-inline-start: 1px solid
             var(--md-sys-color-outline, var(--mdc-theme-primary));
         }
 
@@ -85,8 +85,8 @@ export class GrampsjsPillToggle extends GrampsjsAppStateMixin(LitElement) {
           }
 
           :host([icons-only-narrow]) button.has-icon {
-            padding-left: 14px;
-            padding-right: 14px;
+            padding-inline-start: 14px;
+            padding-inline-end: 14px;
           }
         }
 

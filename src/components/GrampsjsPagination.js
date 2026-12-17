@@ -34,7 +34,7 @@ class GrampsjsPagination extends GrampsjsAppStateMixin(LitElement) {
         }
 
         .range {
-          margin-right: 12px;
+          margin-inline-end: 12px;
           font-variant-numeric: tabular-nums;
         }
 

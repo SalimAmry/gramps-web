@@ -45,7 +45,7 @@ export class GrampsjsViewObject extends GrampsjsView {
         md-fab {
           position: fixed;
           bottom: 32px;
-          right: 32px;
+          inset-inline-end: 32px;
         }
       `,
     ]

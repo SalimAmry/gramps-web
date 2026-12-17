@@ -19,8 +19,8 @@ class GrampsjsCreateTree extends GrampsjsAppStateMixin(LitElement) {
       sharedStyles,
       css`
         .container {
-          margin-left: auto;
-          margin-right: auto;
+          margin-inline-start: auto;
+          margin-inline-end: auto;
           max-width: 30em;
           overflow-x: hidden;
           word-wrap: break-word;
@@ -45,7 +45,7 @@ class GrampsjsCreateTree extends GrampsjsAppStateMixin(LitElement) {
         .progress {
           position: relative;
           top: 0.2em;
-          margin-left: 0.5em;
+          margin-inline-start: 0.5em;
         }
       `,
     ]

@@ -83,7 +83,7 @@ export class GrampsjsViewObjectsBase extends GrampsjsStaleDataMixin(
         md-fab {
           position: fixed;
           bottom: 32px;
-          right: 32px;
+          inset-inline-end: 32px;
         }
 
         .hidden {

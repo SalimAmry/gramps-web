@@ -25,7 +25,7 @@ export const refCountsStyles = css`
   }
 
   button.ref-counts span + grampsjs-icon {
-    margin-left: 6px;
+    margin-inline-start: 6px;
   }
 `
 

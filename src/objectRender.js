@@ -221,7 +221,7 @@ export function renderPrivacyIcon(privacy, appState, {inline = true} = {}) {
     width="16"
     height="16"
     style="${inline
-      ? 'vertical-align: calc(0.36em - 8px); margin-left: 3px'
+      ? 'vertical-align: calc(0.36em - 8px); margin-inline-start: 3px'
       : ''}"
     path="${privacy === 'link' ? mdiLockOutline : mdiLock}"
     color="var(--grampsjs-body-font-color-30)"

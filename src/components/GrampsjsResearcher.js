@@ -45,8 +45,9 @@ export class GrampsjsResearcher extends GrampsjsAppStateMixin(LitElement) {
         td {
           font-size: 1em;
           font-weight: var(--grampsjs-font-weight-body);
-          padding: 6px 24px 6px 0;
-          text-align: left;
+          padding-block: 6px 6px;
+          padding-inline: 0 24px;
+          text-align: start;
           vertical-align: top;
         }
 

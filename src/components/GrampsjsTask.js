@@ -39,8 +39,9 @@ export class GrampsjsTask extends GrampsjsAppStateMixin(LitElement) {
       css`
         /* the task's toolbar, at the end of the heading's first line */
         .actions {
-          float: right;
-          margin: 12px 0 0 16px;
+          float: inline-end;
+          margin-block: 12px 0;
+          margin-inline: 16px 0;
         }
 
         .page-actions {
@@ -54,7 +55,7 @@ export class GrampsjsTask extends GrampsjsAppStateMixin(LitElement) {
         }
 
         .dropdowns md-outlined-select {
-          margin-right: 12px;
+          margin-inline-end: 12px;
           margin-bottom: 18px;
         }
 

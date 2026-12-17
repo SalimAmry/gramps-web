@@ -1,5 +1,32 @@
 import {LitElement, html, css} from 'lit'
+import {
+  mdiArrowLeft,
+  mdiArrowRight,
+  mdiChevronDoubleLeft,
+  mdiChevronDoubleRight,
+  mdiChevronLeft,
+  mdiChevronRight,
+  mdiMenuLeft,
+  mdiMenuRight,
+  mdiPageFirst,
+  mdiPageLast,
+} from '@mdi/js'
 import {sharedStyles} from '../SharedStyles.js'
+
+// Icons that point along the reading direction ("back", "next", "from ... to")
+// and so are mirrored when the page is laid out right to left
+const DIRECTIONAL_PATHS = new Set([
+  mdiArrowLeft,
+  mdiArrowRight,
+  mdiChevronDoubleLeft,
+  mdiChevronDoubleRight,
+  mdiChevronLeft,
+  mdiChevronRight,
+  mdiMenuLeft,
+  mdiMenuRight,
+  mdiPageFirst,
+  mdiPageLast,
+])
 
 export class GrampsjsIcon extends LitElement {
   static get styles() {
@@ -24,6 +51,11 @@ export class GrampsjsIcon extends LitElement {
           display: block;
           width: 100%;
           height: 100%;
+        }
+
+        :host(:dir(rtl)) path.directional {
+          transform: scaleX(-1);
+          transform-origin: 12px 12px;
         }
       `,
     ]
@@ -75,7 +107,11 @@ export class GrampsjsIcon extends LitElement {
         transform="rotate(${this.rotate})"
         preserveAspectRatio="xMidYMid meet"
       >
-        <path fill="${this.color}" d="${this.path}" />
+        <path
+          class="${DIRECTIONAL_PATHS.has(this.path) ? 'directional' : ''}"
+          fill="${this.color}"
+          d="${this.path}"
+        />
       </svg>
     `
   }

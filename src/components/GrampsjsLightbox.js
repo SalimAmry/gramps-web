@@ -18,9 +18,9 @@ class GrampsjsLightbox extends LitElement {
         #lightbox-container {
           background-color: var(--grampsjs-lightbox-background-color);
           position: fixed;
-          left: 0;
+          inset-inline-start: 0;
           top: 0;
-          right: 0;
+          inset-inline-end: 0;
           min-height: 100vh;
           width: 100vw;
           z-index: 10000;
@@ -32,7 +32,7 @@ class GrampsjsLightbox extends LitElement {
           position: fixed;
           overflow: hidden;
           top: 0;
-          left: 0;
+          inset-inline-start: 0;
           bottom: var(--grampsjs-lightbox-toolbar-height);
           color: var(--grampsjs-lightbox-font-color);
           display: flex;
@@ -45,7 +45,7 @@ class GrampsjsLightbox extends LitElement {
           box-sizing: border-box;
           width: 100%;
           top: calc(100vh - var(--grampsjs-lightbox-toolbar-height));
-          left: 0;
+          inset-inline-start: 0;
           background-color: var(--md-sys-color-surface);
           color: var(--md-sys-color-on-surface);
           z-index: 10002;
@@ -101,7 +101,7 @@ class GrampsjsLightbox extends LitElement {
 
         #close-lightbox {
           position: fixed;
-          right: 1.5em;
+          inset-inline-end: 1.5em;
           top: 1.5em;
         }
 
@@ -111,11 +111,11 @@ class GrampsjsLightbox extends LitElement {
         }
 
         .arrow-left {
-          left: 5vw;
+          inset-inline-start: 5vw;
         }
 
         .arrow-right {
-          right: 5vw;
+          inset-inline-end: 5vw;
         }
 
         #media-container {

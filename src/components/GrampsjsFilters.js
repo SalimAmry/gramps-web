@@ -61,14 +61,15 @@ export class GrampsjsFilters extends GrampsjsAppStateMixin(LitElement) {
           align-items: center;
           flex-wrap: wrap;
           gap: 4px 8px;
-          margin-left: auto;
+          margin-inline-start: auto;
         }
 
         .chips {
           display: flex;
           align-items: center;
           flex-wrap: wrap;
-          margin: 12px 0 0 -5px;
+          margin-block: 12px 0;
+          margin-inline: -5px 0;
         }
 
         #filteroff {
@@ -82,7 +83,7 @@ export class GrampsjsFilters extends GrampsjsAppStateMixin(LitElement) {
 
         #input-goql {
           flex: 1;
-          margin-right: 12px;
+          margin-inline-end: 12px;
         }
 
         #input-goql-container span {
@@ -125,6 +126,11 @@ export class GrampsjsFilters extends GrampsjsAppStateMixin(LitElement) {
           transform: rotate(90deg);
         }
 
+        /* the chevron is mirrored right to left, so it turns the other way */
+        details[open] summary grampsjs-icon:dir(rtl) {
+          transform: rotate(-90deg);
+        }
+
         .section-label {
           flex: none;
           font-size: 14px;
@@ -133,7 +139,8 @@ export class GrampsjsFilters extends GrampsjsAppStateMixin(LitElement) {
         }
 
         .section-content {
-          padding: 4px 0 16px 22px;
+          padding-block: 4px 16px;
+          padding-inline: 22px 0;
         }
 
         .advanced {

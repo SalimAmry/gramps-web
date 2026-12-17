@@ -37,7 +37,7 @@ class GrampsjsChatMessage extends GrampsjsAppStateMixin(LitElement) {
         }
 
         grampsjs-chat-tool-calls {
-          padding-left: 35px;
+          padding-inline-start: 35px;
         }
 
         grampsjs-chat-proposal {
@@ -49,15 +49,15 @@ class GrampsjsChatMessage extends GrampsjsAppStateMixin(LitElement) {
           color: var(--grampsjs-body-font-color);
           padding: 10px 20px;
           border-radius: 16px;
-          float: right;
+          float: inline-end;
           max-width: 70%;
-          margin-right: 10px;
+          margin-inline-end: 10px;
         }
 
         .container.alert {
           max-width: 70%;
-          margin-left: auto;
-          margin-right: auto;
+          margin-inline-start: auto;
+          margin-inline-end: auto;
           width: fit-content;
           border-radius: 16px;
           border: 0;
@@ -83,12 +83,12 @@ class GrampsjsChatMessage extends GrampsjsAppStateMixin(LitElement) {
 
         .slot-wrap ul {
           margin: 0.4em 0;
-          padding-left: 1.5em;
+          padding-inline-start: 1.5em;
         }
 
         .slot-wrap ol {
           margin: 0.4em 0;
-          padding-left: 2em;
+          padding-inline-start: 2em;
         }
 
         .slot-wrap h1,
@@ -131,7 +131,7 @@ class GrampsjsChatMessage extends GrampsjsAppStateMixin(LitElement) {
         .slot-wrap td {
           border: 1px solid var(--grampsjs-color-shade-230);
           padding: 0.2em 0.6em;
-          text-align: left;
+          text-align: start;
         }
 
         .slot-wrap th {

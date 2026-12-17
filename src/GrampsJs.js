@@ -230,7 +230,7 @@ export class GrampsJs extends LitElement {
 
         .shortcut-content dt {
           grid-column-start: 1;
-          margin-right: 1.2em;
+          margin-inline-end: 1.2em;
           display: flex;
           align-items: center;
           gap: 4px;

@@ -23,7 +23,8 @@ class GrampsjsChatProposal extends GrampsjsAppStateMixin(LitElement) {
       css`
         :host {
           display: block;
-          margin: 16px 0 0 35px;
+          margin-block: 16px 0;
+          margin-inline: 35px 0;
         }
 
         .proposal {

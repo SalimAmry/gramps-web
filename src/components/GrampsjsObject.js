@@ -231,8 +231,9 @@ export class GrampsjsObject extends GrampsjsAppStateMixin(LitElement) {
 
         /* the object's toolbar, at the end of the heading's first line */
         .profile > .actions {
-          float: right;
-          margin: 12px 0 0 16px;
+          float: inline-end;
+          margin-block: 12px 0;
+          margin-inline: 16px 0;
         }
 
         .content-wrapper {
@@ -260,7 +261,7 @@ export class GrampsjsObject extends GrampsjsAppStateMixin(LitElement) {
         .section {
           flex: 1 1 200px;
           scroll-margin-top: 100px;
-          margin-right: 20px;
+          margin-inline-end: 20px;
           max-width: 100%;
           min-width: 0;
           flex-shrink: 1;
@@ -300,7 +301,7 @@ export class GrampsjsObject extends GrampsjsAppStateMixin(LitElement) {
           position: fixed;
           display: none; /* flex */
           bottom: 0;
-          right: 0;
+          inset-inline-end: 0;
           width: 100%;
           height: 50px;
           background-color: var(--md-sys-color-surface-container);
@@ -342,7 +343,7 @@ export class GrampsjsObject extends GrampsjsAppStateMixin(LitElement) {
 
           #picture > * {
             margin-bottom: 0;
-            margin-left: 32px;
+            margin-inline-start: 32px;
           }
 
           .profile {
@@ -353,25 +354,25 @@ export class GrampsjsObject extends GrampsjsAppStateMixin(LitElement) {
         .toc-button {
           position: relative;
           top: 4px;
-          padding-left: 8px;
+          padding-inline-start: 8px;
         }
 
         @container (min-width: 1200px) {
           div.toc {
             display: block;
-            margin-left: auto;
+            margin-inline-start: auto;
             position: sticky;
             width: 200px;
             top: 100px;
             height: fit-content;
-            margin-left: auto;
+            margin-inline-start: auto;
             overflow-x: hidden;
             text-overflow: ellipsis;
           }
 
           .sections {
             width: calc(100% - 235px);
-            padding-right: 35px;
+            padding-inline-end: 35px;
           }
 
           .row {

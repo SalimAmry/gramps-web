@@ -45,7 +45,7 @@ export class GrampsjsPlaceBox extends GrampsjsConnectedComponent {
         }
 
         .right {
-          text-align: right;
+          text-align: end;
           position: sticky;
           bottom: 0;
           background: var(--md-sys-color-surface-container-high);

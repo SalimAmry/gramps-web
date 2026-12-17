@@ -68,12 +68,12 @@ export class GrampsjsDnaMatch extends GrampsjsAppStateMixin(LitElement) {
         }
 
         .estimate .percent {
-          text-align: right;
-          padding-right: 8px;
+          text-align: end;
+          padding-inline-end: 8px;
         }
 
         .estimate .bar {
-          padding-left: 0;
+          padding-inline-start: 0;
         }
 
         .estimate .track {

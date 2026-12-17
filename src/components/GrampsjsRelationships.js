@@ -28,7 +28,7 @@ export class GrampsjsRelationships extends GrampsjsAppStateMixin(LitElement) {
       sharedStyles,
       css`
         .familybtn {
-          margin-left: 1.5em;
+          margin-inline-start: 1.5em;
         }
 
         h4 {
@@ -39,7 +39,7 @@ export class GrampsjsRelationships extends GrampsjsAppStateMixin(LitElement) {
         .number {
           color: var(--grampsjs-body-font-color-35);
           font-size: 22px;
-          margin-left: 0.3em;
+          margin-inline-start: 0.3em;
         }
 
         .reorder-buttons {
@@ -54,7 +54,7 @@ export class GrampsjsRelationships extends GrampsjsAppStateMixin(LitElement) {
         }
 
         .edit-buttons {
-          margin-left: 0.5em;
+          margin-inline-start: 0.5em;
           display: flex;
           align-items: center;
         }

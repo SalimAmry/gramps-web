@@ -47,7 +47,7 @@ class GrampsjsChatToolCalls extends LitElement {
         .status-text {
           font-size: 13px;
           color: var(--grampsjs-text-secondary-color);
-          margin-left: 6px;
+          margin-inline-start: 6px;
         }
 
         @keyframes popIn {

@@ -82,7 +82,7 @@ class GrampsjsLogin extends GrampsjsAppStateMixin(LitElement) {
           /* override sharedStyles label rules */
           display: block;
           position: absolute;
-          left: 12px;
+          inset-inline-start: 12px;
           top: 50%;
           transform: translateY(-50%);
           color: var(--md-sys-color-on-surface-variant);

@@ -51,7 +51,7 @@ export class GrampsjsTable extends GrampsjsAppStateMixin(LitElement) {
         }
 
         tbody td {
-          text-align: left;
+          text-align: start;
           display: block;
           padding: 0 10px;
           border: none;
@@ -106,7 +106,7 @@ export class GrampsjsTable extends GrampsjsAppStateMixin(LitElement) {
         }
 
         table.wide thead th {
-          text-align: left;
+          text-align: start;
           padding: 14px 16px;
           font-size: 14px;
           color: var(--grampsjs-text-secondary-color);
@@ -222,11 +222,11 @@ export class GrampsjsTable extends GrampsjsAppStateMixin(LitElement) {
         table:not(.wide) tbody td.card-actions {
           position: absolute;
           top: 10px;
-          right: 0;
+          inset-inline-end: 0;
         }
 
         table:not(.wide) tbody tr:has(td.card-actions) td.card-title {
-          padding-right: var(--grampsjs-table-card-actions-width, 96px);
+          padding-inline-end: var(--grampsjs-table-card-actions-width, 96px);
         }
 
         .mobile-sort {
@@ -245,12 +245,12 @@ export class GrampsjsTable extends GrampsjsAppStateMixin(LitElement) {
         /* Narrow (card) mode: pull checkbox out of grid flow, pin to left */
         table:not(.wide) tbody tr:has(td.col-select) {
           position: relative;
-          padding-left: 48px;
+          padding-inline-start: 48px;
         }
 
         table:not(.wide) tbody td.col-select {
           position: absolute;
-          left: 0;
+          inset-inline-start: 0;
           top: 0;
           bottom: 0;
           width: 48px;
@@ -283,7 +283,8 @@ export class GrampsjsTable extends GrampsjsAppStateMixin(LitElement) {
           display: flex;
           align-items: center;
           gap: 8px;
-          padding: 4px 4px 4px 8px;
+          padding-block: 4px 4px;
+          padding-inline: 8px 4px;
           font-size: 14px;
           color: var(--grampsjs-text-secondary-color);
         }

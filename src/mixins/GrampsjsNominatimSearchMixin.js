@@ -29,14 +29,14 @@ export const nominatimSearchStyles = css`
     cursor: pointer;
     font: inherit;
     color: inherit;
-    text-align: left;
+    text-align: start;
     width: 100%;
   }
 
   .attribution {
     font-size: 0.8em;
     color: var(--grampsjs-body-font-color-40);
-    text-align: right;
+    text-align: end;
   }
 
   .attribution a:link,
@@ -101,7 +101,7 @@ export const GrampsjsNominatimSearchMixin = superclass =>
     _renderSearchBox() {
       return html`
         <div>
-          <div style="width:calc(100% - 60px);float:left;">
+          <div style="width:calc(100% - 60px);float:inline-start;">
             <grampsjs-form-string
               @formdata:changed="${this._handleSearchField}"
               @keydown="${this._handleSearchKey}"
@@ -110,7 +110,7 @@ export const GrampsjsNominatimSearchMixin = superclass =>
               fullwidth
             ></grampsjs-form-string>
           </div>
-          <div style="float:left;padding:5px;">
+          <div style="float:inline-start;padding:5px;">
             <md-icon-button
               @click="${this._executeSearch}"
               aria-label="${this._('Search')}"

@@ -76,7 +76,8 @@ export class GrampsjsOidcAccounts extends GrampsjsAppStateMixin(LitElement) {
         }
 
         md-outlined-button {
-          margin: 0 0.5em 0.5em 0;
+          margin-block: 0 0.5em;
+          margin-inline: 0 0.5em;
         }
       `,
     ]

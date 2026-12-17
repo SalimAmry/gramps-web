@@ -57,6 +57,11 @@ export class GrampsjsCollapsibleSection extends LitElement {
         transform: rotate(90deg);
       }
 
+      /* the chevron is mirrored right to left, so it turns the other way */
+      details[open] .chevron:dir(rtl) {
+        transform: rotate(-90deg);
+      }
+
       .title {
         grid-area: title;
         font-size: 1.5em;
@@ -72,7 +77,7 @@ export class GrampsjsCollapsibleSection extends LitElement {
       }
 
       .content {
-        padding-left: calc(22px + 0.4em);
+        padding-inline-start: calc(22px + 0.4em);
         padding-bottom: 1.25em;
       }
     `

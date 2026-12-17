@@ -38,13 +38,13 @@ export class GrampsjsImportCounts extends GrampsjsAppStateMixin(LitElement) {
 
         th,
         td {
-          text-align: right;
+          text-align: end;
           padding: 0.3em 0.6em;
         }
 
         th:first-child,
         td:first-child {
-          text-align: left;
+          text-align: start;
         }
       `,
     ]

@@ -32,7 +32,7 @@ class GrampsjsFormEditLatLong extends GrampsjsNominatimSearchMixin(
   renderForm() {
     return html`
       <div>
-        <div style="width:calc(50% - 20px);margin-right:20px;float:left;">
+        <div style="width:calc(50% - 20px);margin-inline-end:20px;float:inline-start;">
           <grampsjs-form-string
             @formdata:changed="${this._handleFormData}"
             fullwidth
@@ -42,7 +42,7 @@ class GrampsjsFormEditLatLong extends GrampsjsNominatimSearchMixin(
             style="width:50%;"
           ></grampsjs-form-string>
         </div>
-        <div style="width:50%;float:left;">
+        <div style="width:50%;float:inline-start;">
           <grampsjs-form-string
             fullwidth
             @formdata:changed="${this._handleFormData}"

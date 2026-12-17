@@ -83,8 +83,8 @@ export class GrampsjsGallery extends GrampsjsAppStateMixin(LitElement) {
         .first-tile-badge {
           position: absolute;
           top: 4px;
-          left: 4px;
-          right: 40px;
+          inset-inline-start: 4px;
+          inset-inline-end: 40px;
           width: fit-content;
           max-width: calc(100% - 44px);
           box-sizing: border-box;
@@ -103,7 +103,7 @@ export class GrampsjsGallery extends GrampsjsAppStateMixin(LitElement) {
         .privacy-badge {
           position: absolute;
           top: 4px;
-          right: 4px;
+          inset-inline-end: 4px;
           display: flex;
           padding: 4px;
           border-radius: 50%;
@@ -114,13 +114,13 @@ export class GrampsjsGallery extends GrampsjsAppStateMixin(LitElement) {
         .privacy-button {
           position: absolute;
           top: 4px;
-          right: 4px;
+          inset-inline-end: 4px;
         }
 
         .tile-overlay {
           position: absolute;
           bottom: 4px;
-          right: 4px;
+          inset-inline-end: 4px;
           display: flex;
           gap: 2px;
         }
@@ -137,7 +137,7 @@ export class GrampsjsGallery extends GrampsjsAppStateMixin(LitElement) {
         .tile button.ref-counts {
           position: absolute;
           bottom: 4px;
-          left: 4px;
+          inset-inline-start: 4px;
           background: var(--md-sys-color-surface-container-highest);
         }
 

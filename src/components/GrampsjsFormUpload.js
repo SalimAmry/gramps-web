@@ -49,7 +49,7 @@ class GrampsjsFormUpload extends GrampsjsAppStateMixin(LitElement) {
         span.filename {
           font-size: 0.8em;
           line-height: 36px;
-          margin-left: 1em;
+          margin-inline-start: 1em;
         }
       `,
     ]

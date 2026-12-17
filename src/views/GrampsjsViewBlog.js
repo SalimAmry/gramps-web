@@ -18,7 +18,7 @@ export class GrampsjsViewBlog extends GrampsjsStaleDataMixin(GrampsjsView) {
       super.styles,
       css`
         h2 {
-          margin-left: 15px;
+          margin-inline-start: 15px;
         }
 
         #posts {
@@ -60,7 +60,7 @@ export class GrampsjsViewBlog extends GrampsjsStaleDataMixin(GrampsjsView) {
         md-fab {
           position: fixed;
           bottom: 32px;
-          right: 32px;
+          inset-inline-end: 32px;
         }
       `,
     ]

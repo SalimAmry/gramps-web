@@ -99,8 +99,9 @@ class GrampsjsObjectPickerDialog extends GrampsjsAppStateMixin(LitElement) {
           display: flex;
           align-items: center;
           gap: 10px;
-          padding: 10px 12px 10px 9px;
-          border-left: 3px solid transparent;
+          padding-block: 10px 10px;
+          padding-inline: 9px 12px;
+          border-inline-start: 3px solid transparent;
           cursor: pointer;
           font-size: 14px;
           line-height: 1.3;
@@ -113,7 +114,7 @@ class GrampsjsObjectPickerDialog extends GrampsjsAppStateMixin(LitElement) {
         }
 
         .sidebar-item.active {
-          border-left-color: var(--md-sys-color-primary);
+          border-inline-start-color: var(--md-sys-color-primary);
           color: var(--md-sys-color-primary);
           font-weight: 500;
         }
@@ -134,7 +135,7 @@ class GrampsjsObjectPickerDialog extends GrampsjsAppStateMixin(LitElement) {
         }
 
         grampsjs-button-toggle {
-          margin-right: 0.35em;
+          margin-inline-end: 0.35em;
           margin-bottom: 0.35em;
           display: inline-block;
         }

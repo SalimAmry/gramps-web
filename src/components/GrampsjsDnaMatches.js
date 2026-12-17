@@ -29,7 +29,7 @@ function renderRelationshipCell(value) {
         height="18"
         width="18"
         viewBox="0 0 24 24"
-        style="vertical-align: text-bottom; margin-right: 4px;"
+        style="vertical-align: text-bottom; margin-inline-end: 4px;"
       >
         <title>${value.warning}</title>
         <path
@@ -99,7 +99,7 @@ export class GrampsjsDnaMatches extends GrampsjsAppStateMixin(LitElement) {
         }
         .head {
           display: inline-block;
-          margin-right: 2em;
+          margin-inline-end: 2em;
           vertical-align: middle;
           width: 10rem;
           padding: 20px 0;

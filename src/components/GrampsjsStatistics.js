@@ -89,7 +89,7 @@ export class GrampsjsStatistics extends GrampsjsAppStateMixin(LitElement) {
         }
 
         td.number {
-          text-align: right;
+          text-align: end;
           font-weight: var(--grampsjs-font-weight-medium);
           font-variant-numeric: tabular-nums;
         }

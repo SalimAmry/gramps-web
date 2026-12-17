@@ -90,7 +90,8 @@ class GrampsjsNavDrawer extends GrampsjsAppStateMixin(LitElement) {
           align-items: center;
           gap: 8px;
           height: var(--grampsjs-app-bar-height, 64px);
-          padding: 0 12px 0 16px;
+          padding-block: 0 0;
+          padding-inline: 16px 12px;
           box-sizing: border-box;
           flex: none;
         }

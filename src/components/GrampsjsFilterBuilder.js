@@ -157,9 +157,10 @@ export class GrampsjsFilterBuilder extends GrampsjsAppStateMixin(LitElement) {
         }
 
         .group-children {
-          margin: 16px 0 0 12px;
-          padding-left: 12px;
-          border-left: 2px solid var(--md-sys-color-outline-variant);
+          margin-block: 16px 0;
+          margin-inline: 12px 0;
+          padding-inline-start: 12px;
+          border-inline-start: 2px solid var(--md-sys-color-outline-variant);
         }
 
         .group-children > * {
@@ -245,6 +246,11 @@ export class GrampsjsFilterBuilder extends GrampsjsAppStateMixin(LitElement) {
           transform: rotate(90deg);
         }
 
+        /* the chevron is mirrored right to left, so it turns the other way */
+        details[open] summary grampsjs-icon:dir(rtl) {
+          transform: rotate(-90deg);
+        }
+
         .category {
           font-size: 14px;
           font-weight: 500;
@@ -304,7 +310,7 @@ export class GrampsjsFilterBuilder extends GrampsjsAppStateMixin(LitElement) {
           display: flex;
           flex-wrap: wrap;
           gap: 8px;
-          margin-right: auto;
+          margin-inline-end: auto;
         }
       `,
     ]

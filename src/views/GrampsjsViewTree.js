@@ -124,7 +124,8 @@ export class GrampsjsViewTree extends GrampsjsStaleDataMixin(GrampsjsView) {
           border-radius: 16px;
           z-index: 1;
           /* The first icon is centred below the first icon of the switcher */
-          padding: 0 10px 0 5px;
+          padding-block: 0 0;
+          padding-inline: 5px 10px;
           display: flex;
           align-items: center;
           --grampsjs-icon-button-color: var(--grampsjs-body-font-color-35);
@@ -136,15 +137,15 @@ export class GrampsjsViewTree extends GrampsjsStaleDataMixin(GrampsjsView) {
 
         #chart {
           height: calc(var(--grampsjs-content-height) - 85px);
-          margin-left: -40px;
-          margin-right: -40px;
+          margin-inline-start: -40px;
+          margin-inline-end: -40px;
           margin-bottom: -25px;
         }
 
         @media (max-width: 768px) {
           #chart {
-            margin-left: -20px;
-            margin-right: -20px;
+            margin-inline-start: -20px;
+            margin-inline-end: -20px;
           }
         }
 
@@ -158,20 +159,21 @@ export class GrampsjsViewTree extends GrampsjsStaleDataMixin(GrampsjsView) {
         #selected-person {
           position: absolute;
           top: 60px;
-          left: 0;
+          inset-inline-start: 0;
           z-index: 1;
           display: inline-flex;
           align-items: center;
           gap: 12px;
           max-width: min(360px, 80vw);
           height: 48px;
-          padding: 0 8px 0 9px;
+          padding-block: 0 0;
+          padding-inline: 9px 8px;
           border: none;
           border-radius: 24px;
           background-color: var(--md-sys-color-surface-container-low);
           color: var(--grampsjs-body-font-color);
           font: inherit;
-          text-align: left;
+          text-align: start;
           text-decoration: none;
           cursor: pointer;
         }
@@ -252,7 +254,7 @@ export class GrampsjsViewTree extends GrampsjsStaleDataMixin(GrampsjsView) {
         md-fab {
           position: fixed;
           bottom: 32px;
-          right: 32px;
+          inset-inline-end: 32px;
         }
       `,
     ]

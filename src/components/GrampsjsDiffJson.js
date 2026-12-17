@@ -38,7 +38,8 @@ export class GrampsjsDiffJson extends GrampsjsAppStateMixin(LitElement) {
           font-family: var(--grampsjs-mono-font-family);
           font-size: 14px;
           margin: 0;
-          padding: 0 0 0 14px;
+          padding-block: 0 0;
+          padding-inline: 14px 0;
           display: inline-block;
         }
         .jsondiffpatch-delta pre {
@@ -50,12 +51,14 @@ export class GrampsjsDiffJson extends GrampsjsAppStateMixin(LitElement) {
         }
         ul.jsondiffpatch-delta {
           list-style-type: none;
-          padding: 0 0 0 22px;
+          padding-block: 0 0;
+          padding-inline: 22px 0;
           margin: 0;
         }
         .jsondiffpatch-delta ul {
           list-style-type: none;
-          padding: 0 0 0 22px;
+          padding-block: 0 0;
+          padding-inline: 22px 0;
           margin: 0;
         }
         .jsondiffpatch-added .jsondiffpatch-property-name,
@@ -124,7 +127,7 @@ export class GrampsjsDiffJson extends GrampsjsAppStateMixin(LitElement) {
         }
         .jsondiffpatch-property-name {
           display: inline-block;
-          padding-right: 5px;
+          padding-inline-end: 5px;
           vertical-align: top;
         }
         .jsondiffpatch-property-name:after {
@@ -167,7 +170,7 @@ export class GrampsjsDiffJson extends GrampsjsAppStateMixin(LitElement) {
           display: inline-block;
         }
         .jsondiffpatch-modified .jsondiffpatch-right-value {
-          margin-left: 5px;
+          margin-inline-start: 5px;
         }
         .jsondiffpatch-moved .jsondiffpatch-value {
           display: none;

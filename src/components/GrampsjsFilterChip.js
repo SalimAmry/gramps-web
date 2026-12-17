@@ -36,7 +36,7 @@ export class GrampsjsFilterChip extends GrampsjsAppStateMixin(LitElement) {
         }
 
         .chip md-icon-button {
-          margin-left: 4px;
+          margin-inline-start: 4px;
           --md-icon-button-icon-size: 14px;
           --md-icon-button-state-layer-width: 18px;
           --md-icon-button-state-layer-height: 18px;

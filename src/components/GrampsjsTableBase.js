@@ -28,7 +28,7 @@ export class GrampsjsTableBase extends GrampsjsAppStateMixin(LitElement) {
         td {
           padding: 12px 16px;
           border-bottom: 1px solid var(--grampsjs-divider-color);
-          text-align: left;
+          text-align: start;
           margin: 0;
         }
 

@@ -114,7 +114,7 @@ export class GrampsjsViewAdminSettings extends GrampsjsView {
         grampsjs-icon.status {
           width: 18px;
           height: 18px;
-          margin-right: 5px;
+          margin-inline-end: 5px;
         }
 
         .small {

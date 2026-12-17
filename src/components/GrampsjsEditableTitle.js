@@ -28,6 +28,8 @@ export class GrampsjsEditableTitle extends GrampsjsAppStateMixin(LitElement) {
           display: block;
           font: inherit;
           line-height: inherit;
+          /* a name in Latin letters reads left to right on a right-to-left page */
+          unicode-bidi: plaintext;
         }
 
         .display,
@@ -41,7 +43,7 @@ export class GrampsjsEditableTitle extends GrampsjsAppStateMixin(LitElement) {
           cursor: text;
           border-radius: 5px;
           padding: 0 6px;
-          margin-left: -6px;
+          margin-inline-start: -6px;
         }
 
         .text.editable:hover {

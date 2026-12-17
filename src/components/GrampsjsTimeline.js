@@ -53,7 +53,7 @@ export class GrampsjsTimeline extends GrampsjsAppStateMixin(LitElement) {
         .chart-controls {
           position: absolute;
           bottom: 16px;
-          right: 8px;
+          inset-inline-end: 8px;
           display: flex;
           flex-direction: column;
           z-index: 1;

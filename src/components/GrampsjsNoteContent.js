@@ -128,6 +128,8 @@ export class GrampsjsNoteContent extends LitElement {
         }
 
         .note {
+          /* each paragraph takes the direction of its own text */
+          unicode-bidi: plaintext;
           font-weight: var(--grampsjs-font-weight-body);
         }
 
@@ -184,7 +186,7 @@ export class GrampsjsNoteContent extends LitElement {
         }
 
         .note-container.frame {
-          border-left: 3px solid var(--md-sys-color-outline-variant);
+          border-inline-start: 3px solid var(--md-sys-color-outline-variant);
           padding: 4px 24px;
         }
 

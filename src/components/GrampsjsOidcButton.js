@@ -20,7 +20,7 @@ class GrampsjsOidcButton extends LitElement {
         }
 
         grampsjs-icon {
-          margin-right: 8px;
+          margin-inline-end: 8px;
         }
 
         md-circular-progress {
@@ -28,7 +28,8 @@ class GrampsjsOidcButton extends LitElement {
           --md-circular-progress-active-indicator-width: 18;
           width: 22px;
           height: 22px;
-          margin: -2px 6px -2px -2px;
+          margin-block: -2px -2px;
+          margin-inline: -2px 6px;
         }
       `,
     ]

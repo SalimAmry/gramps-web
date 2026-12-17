@@ -77,7 +77,7 @@ export class GrampsjsObjectPreview extends GrampsjsAppStateMixin(LitElement) {
         position: fixed;
         z-index: 9999;
         top: 0;
-        left: 0;
+        inset-inline-start: 0;
       }
 
       #popup {
@@ -106,7 +106,7 @@ export class GrampsjsObjectPreview extends GrampsjsAppStateMixin(LitElement) {
       #open-btn {
         position: absolute;
         top: 4px;
-        right: 8px;
+        inset-inline-end: 8px;
         z-index: 1;
       }
 
@@ -114,7 +114,7 @@ export class GrampsjsObjectPreview extends GrampsjsAppStateMixin(LitElement) {
         height: 100%;
         overflow-y: auto;
         padding: 16px;
-        padding-right: 56px;
+        padding-inline-end: 56px;
         box-sizing: border-box;
       }
     `

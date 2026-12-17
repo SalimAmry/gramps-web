@@ -67,7 +67,7 @@ export class GrampsjsViewNewMedia extends GrampsjsNewMediaMixin(
         .file-entry-actions {
           position: absolute;
           top: 8px;
-          right: 8px;
+          inset-inline-end: 8px;
         }
 
         .file-fields {

@@ -80,7 +80,8 @@ class GrampsjsRecordChanges extends GrampsjsAppStateMixin(LitElement) {
           display: grid;
           grid-template-columns: minmax(0, max-content) minmax(0, 1fr);
           gap: 6px 20px;
-          margin: 10px 0 0 34px;
+          margin-block: 10px 0;
+          margin-inline: 34px 0;
         }
 
         .field {
@@ -122,7 +123,7 @@ class GrampsjsRecordChanges extends GrampsjsAppStateMixin(LitElement) {
           .rows {
             grid-template-columns: minmax(0, 1fr);
             row-gap: 0;
-            margin-left: 0;
+            margin-inline-start: 0;
           }
 
           .values {

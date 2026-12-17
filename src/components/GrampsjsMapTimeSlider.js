@@ -37,12 +37,12 @@ class GrampsjsMapTimeSlider extends GrampsjsAppStateMixin(LitElement) {
           font-weight: 600;
           color: var(--grampsjs-text-secondary-color);
           white-space: nowrap;
-          margin-left: 4px;
-          margin-right: 12px;
+          margin-inline-start: 4px;
+          margin-inline-end: 12px;
           line-height: 24px;
           height: 24px;
           min-width: 75px;
-          text-align: right;
+          text-align: end;
         }
 
         :host([disabled]) div.date {

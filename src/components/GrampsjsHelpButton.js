@@ -24,7 +24,8 @@ export class GrampsjsHelpButton extends GrampsjsAppStateMixin(LitElement) {
           vertical-align: middle;
           /* the state layer extends beyond the line; negative margins keep
              it from adding height */
-          margin: -8px 0 -8px 4px;
+          margin-block: -8px -8px;
+          margin-inline: 4px 0;
         }
 
         md-icon-button {

@@ -87,7 +87,7 @@ class GrampsjsFormEditEventInContext extends GrampsjsNewEventMixin(
         }
 
         .actions {
-          text-align: right;
+          text-align: end;
         }
       `,
     ]

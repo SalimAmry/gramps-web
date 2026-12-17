@@ -34,8 +34,8 @@ class GrampsjsFirstRun extends GrampsjsAppStateMixin(LitElement) {
       sharedStyles,
       css`
         .container {
-          margin-left: auto;
-          margin-right: auto;
+          margin-inline-start: auto;
+          margin-inline-end: auto;
           max-width: 30em;
           overflow-x: hidden;
           word-wrap: break-word;

@@ -118,7 +118,7 @@ export const sharedStyles = css`
 
   .linkicon {
     --md-icon-size: 15px;
-    margin-right: 8px;
+    margin-inline-end: 8px;
     position: relative;
     bottom: -1px;
     opacity: 0.7;
@@ -174,8 +174,8 @@ export const sharedStyles = css`
   }
 
   dl div {
-    float: left;
-    margin-right: 3rem;
+    float: inline-start;
+    margin-inline-end: 3rem;
   }
 
   /* --grampsjs-block-inset indents headings and paragraphs to line up with
@@ -194,7 +194,7 @@ export const sharedStyles = css`
 
   grampsjs-icon.inline {
     vertical-align: middle;
-    padding-right: 0.2em;
+    padding-inline-end: 0.2em;
     position: relative;
     bottom: auto;
     top: auto;
@@ -210,7 +210,7 @@ export const sharedStyles = css`
   }
 
   .event {
-    margin-right: 1em;
+    margin-inline-end: 1em;
   }
 
   .sym {
@@ -279,7 +279,7 @@ export const sharedStyles = css`
 
   .alert {
     background-color: var(--grampsjs-alert-background-color);
-    border-left: 4px solid var(--grampsjs-alert-border-color);
+    border-inline-start: 4px solid var(--grampsjs-alert-border-color);
     border-radius: 5px;
     padding: 0.8em 1em;
     color: var(--grampsjs-body-font-color);
@@ -288,12 +288,12 @@ export const sharedStyles = css`
 
   .alert.error {
     background-color: var(--grampsjs-alert-error-background-color);
-    border-left-color: var(--grampsjs-alert-error-border-color);
+    border-inline-start-color: var(--grampsjs-alert-error-border-color);
   }
 
   .alert.warn {
     background-color: var(--grampsjs-alert-warn-background-color);
-    border-left-color: var(--grampsjs-alert-warn-border-color);
+    border-inline-start-color: var(--grampsjs-alert-warn-border-color);
   }
 
   .success {
@@ -327,13 +327,13 @@ export const sharedStyles = css`
   grampsjs-task-progress-indicator.button {
     position: relative;
     top: 6px;
-    left: 10px;
+    inset-inline-start: 10px;
   }
 
   grampsjs-task-progress-indicator.button-left {
     position: relative;
     top: 6px;
-    right: 10px;
+    inset-inline-end: 10px;
   }
 
   .monospace {

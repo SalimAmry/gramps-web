@@ -50,7 +50,8 @@ export class GrampsjsSearchBox extends GrampsjsAppStateMixin(LitElement) {
           gap: 8px;
           box-sizing: border-box;
           height: 40px;
-          padding: 0 16px 0 12px;
+          padding-block: 0 0;
+          padding-inline: 12px 16px;
           border-radius: 20px;
           background-color: var(--grampsjs-field-color);
           color: var(--md-sys-color-on-surface-variant);
@@ -83,7 +84,7 @@ export class GrampsjsSearchBox extends GrampsjsAppStateMixin(LitElement) {
         .panel {
           position: absolute;
           top: calc(100% + 6px);
-          right: 0;
+          inset-inline-end: 0;
           z-index: 1;
           box-sizing: border-box;
           width: 440px;
@@ -103,8 +104,8 @@ export class GrampsjsSearchBox extends GrampsjsAppStateMixin(LitElement) {
         :host([fullwidth]) .panel {
           position: fixed;
           top: calc(var(--grampsjs-app-bar-height, 56px) + 4px);
-          left: 8px;
-          right: 8px;
+          inset-inline-start: 8px;
+          inset-inline-end: 8px;
           width: auto;
           max-width: none;
         }
