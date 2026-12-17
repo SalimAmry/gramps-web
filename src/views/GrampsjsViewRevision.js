@@ -31,6 +31,7 @@ import {recordChange, revisionItem} from '../chatProposal.js'
 
 import {renderIconSvg} from '../icons.js'
 import {fireEvent, objectTypeSingular, taskErrorMessage} from '../util.js'
+import {markReviewed, takeOpenedFromReviews} from '../reviews.js'
 
 export class GrampsjsViewRevision extends GrampsjsView {
   static get styles() {
@@ -552,11 +553,16 @@ export class GrampsjsViewRevision extends GrampsjsView {
     }
   }
 
-  _handleUndoComplete() {
+  async _handleUndoComplete() {
     this._undoTaskRunning = false
     this._undoDialogOpen = false
+    const fromReviews = takeOpenedFromReviews(this.transactionId)
+    // An undone change no longer waits for a review
+    if (this.appState.permissions.canReviewChanges) {
+      await markReviewed(this.appState, [Number(this.transactionId)], 'undone')
+    }
     fireEvent(this, 'db:changed')
-    fireEvent(this, 'nav', {path: 'revisions'})
+    fireEvent(this, 'nav', {path: fromReviews ? 'reviews' : 'revisions'})
   }
 
   _handleUndoError(e) {

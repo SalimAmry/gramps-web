@@ -46,6 +46,7 @@ import '../views/GrampsjsViewUserManagement.js'
 import '../views/GrampsjsViewRecent.js'
 import '../views/GrampsjsViewRevisions.js'
 import '../views/GrampsjsViewRevision.js'
+import '../views/GrampsjsViewReviews.js'
 import '../views/GrampsjsViewBookmarks.js'
 import '../views/GrampsjsViewDnaMatches.js'
 import '../views/GrampsjsViewYDna.js'
@@ -395,6 +396,15 @@ class GrampsjsPages extends GrampsjsAppStateMixin(LitElement) {
               ?active=${this.appState.path.page === 'revisions'}
               .appState="${this.appState}"
             ></grampsjs-view-revisions>
+          `
+        : ''}
+      ${this.appState.permissions.canReviewChanges
+        ? html`
+            <grampsjs-view-reviews
+              class="page"
+              ?active=${this.appState.path.page === 'reviews'}
+              .appState="${this.appState}"
+            ></grampsjs-view-reviews>
           `
         : ''}
       <grampsjs-view-revision

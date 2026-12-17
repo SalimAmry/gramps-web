@@ -120,6 +120,7 @@ export const PAGE_TITLES = {
   report: '_Reports',
   revisions: 'Revisions',
   revision: 'Revisions',
+  reviews: 'Changes to review',
   search: 'Search',
   settings: 'Settings',
   help: 'Help',

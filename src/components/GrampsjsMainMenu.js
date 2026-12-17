@@ -31,11 +31,14 @@ import {
   mdiTimeline,
   mdiTimelineOutline,
   mdiPuzzleOutline,
+  mdiAccountCheck,
+  mdiAccountCheckOutline,
 } from '@mdi/js'
 import {sharedStyles} from '../SharedStyles.js'
 import {GrampsjsAppStateMixin} from '../mixins/GrampsjsAppStateMixin.js'
 import {LISTS_PAGES} from '../routing.js'
 import {TREE_CONFIG_PLUGIN_MENU} from '../api.js'
+import {REVIEWS_URL} from '../reviews.js'
 import {getViews, translate} from '../plugins/registry.js'
 import './GrampsjsIcon.js'
 import './GrampsjsTooltip.js'
@@ -88,6 +91,12 @@ const GROUPS = [
       pages: ['revisions', 'revision'],
       label: 'Revisions',
     },
+    {
+      id: 'reviews',
+      href: '/reviews',
+      pages: ['reviews'],
+      label: 'Changes to review',
+    },
   ],
 ]
 
@@ -108,6 +117,7 @@ const ICONS = {
   reports: [mdiFileExportOutline, mdiFileExport],
   export: [mdiDownloadOutline, mdiDownload],
   revisions: [mdiSourceCommit],
+  reviews: [mdiAccountCheckOutline, mdiAccountCheck],
 }
 
 class GrampsjsMainMenu extends GrampsjsAppStateMixin(LitElement) {
@@ -159,6 +169,32 @@ class GrampsjsMainMenu extends GrampsjsAppStateMixin(LitElement) {
           --md-focus-ring-shape: 8px;
         }
 
+        .count {
+          margin-inline-start: auto;
+          min-width: 20px;
+          height: 20px;
+          padding: 0 6px;
+          box-sizing: border-box;
+          border-radius: 10px;
+          font-size: 12px;
+          line-height: 20px;
+          text-align: center;
+          color: var(--md-sys-color-on-primary);
+          background-color: var(--md-sys-color-primary);
+        }
+
+        /* on the rail the count sits on the icon's corner */
+        :host([rail]) .count {
+          position: absolute;
+          top: 2px;
+          inset-inline-start: 26px;
+          min-width: 16px;
+          height: 16px;
+          padding: 0 4px;
+          font-size: 10px;
+          line-height: 16px;
+        }
+
         a grampsjs-icon {
           flex: 0 0 auto;
           color: var(--md-sys-color-on-surface-variant);
@@ -198,29 +234,62 @@ class GrampsjsMainMenu extends GrampsjsAppStateMixin(LitElement) {
   static get properties() {
     return {
       rail: {type: Boolean, reflect: true},
+      _reviewCount: {type: Number, attribute: false},
     }
   }
 
   constructor() {
     super()
     this.rail = false
+    this._reviewCount = 0
     this._handlePluginsChanged = () => this.requestUpdate()
+    this._handleReviewsChanged = () => this._fetchReviewCount()
   }
 
   connectedCallback() {
     super.connectedCallback()
     window.addEventListener('plugins:changed', this._handlePluginsChanged)
+    for (const name of ['reviews:changed', 'history:changed', 'db:changed']) {
+      window.addEventListener(name, this._handleReviewsChanged)
+    }
   }
 
   disconnectedCallback() {
     window.removeEventListener('plugins:changed', this._handlePluginsChanged)
+    for (const name of ['reviews:changed', 'history:changed', 'db:changed']) {
+      window.removeEventListener(name, this._handleReviewsChanged)
+    }
     super.disconnectedCallback()
+  }
+
+  updated(changed) {
+    super.updated?.(changed)
+    const canReview = !!this.appState?.permissions?.canReviewChanges
+    if (canReview !== this._couldReview) {
+      this._couldReview = canReview
+      this._fetchReviewCount()
+    }
+  }
+
+  // The number of changes by relatives that wait for a review
+  async _fetchReviewCount() {
+    if (!this.appState?.permissions?.canReviewChanges) {
+      this._reviewCount = 0
+      return
+    }
+    const result = await this.appState.apiGet(`${REVIEWS_URL}?pagesize=1`, {
+      background: true,
+    })
+    if ('data' in result) {
+      this._reviewCount = Number(result.total_count) || 0
+    }
   }
 
   _isShown(id) {
     if (id === 'dna') return !this.appState.frontendConfig.hideDNALink
     if (id === 'chat') return this.canUseChat
     if (id === 'revisions') return this.appState.permissions.canViewPrivate
+    if (id === 'reviews') return this.appState.permissions.canReviewChanges
     return true
   }
 
@@ -233,6 +302,7 @@ class GrampsjsMainMenu extends GrampsjsAppStateMixin(LitElement) {
       text: this._(label),
       outline,
       filled,
+      count: id === 'reviews' ? this._reviewCount : 0,
     })
   }
 
@@ -257,7 +327,7 @@ class GrampsjsMainMenu extends GrampsjsAppStateMixin(LitElement) {
       )
   }
 
-  _link({id, href, selected, text, outline, filled = outline}) {
+  _link({id, href, selected, text, outline, filled = outline, count = 0}) {
     return html`
       <a
         id="nav-${id}"
@@ -272,6 +342,9 @@ class GrampsjsMainMenu extends GrampsjsAppStateMixin(LitElement) {
           color="currentColor"
         ></grampsjs-icon>
         <span class="label">${text}</span>
+        ${count > 0
+          ? html`<span class="count">${count > 99 ? '99+' : count}</span>`
+          : ''}
       </a>
       ${this.rail
         ? html`<grampsjs-tooltip

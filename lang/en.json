@@ -543,5 +543,14 @@
   "Send welcome e-mail": "Send welcome e-mail",
   "Welcome e-mail sent": "Welcome e-mail sent",
   "All users": "All users",
-  "This note is also attached to other objects. Your changes will show there too.": "This note is also attached to other objects. Your changes will show there too."
+  "This note is also attached to other objects. Your changes will show there too.": "This note is also attached to other objects. Your changes will show there too.",
+  "Changes to review": "Changes to review",
+  "Changes made by relatives that nobody has reviewed yet. Keep a change to take it off this list, or open it to see the details and undo it.": "Changes made by relatives that nobody has reviewed yet. Keep a change to take it off this list, or open it to see the details and undo it.",
+  "Changes by": "Changes by",
+  "Editors and contributors": "Editors and contributors",
+  "Contributors only": "Contributors only",
+  "Keep all on this page": "Keep all on this page",
+  "Nothing to review": "Nothing to review",
+  "Keep": "Keep",
+  "Review or undo": "Review or undo"
 }

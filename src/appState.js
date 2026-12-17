@@ -298,6 +298,7 @@ export function getInitialAppState() {
       canImport: false,
       canUseChat: false,
       canUpgradeTree: false,
+      canReviewChanges: false,
       canEditTree: false,
       canManageBackups: false,
       canViewOtherTree: false,
@@ -438,6 +439,7 @@ export function appStateUpdatePermissions(appState) {
     canUpgradeTree: rawPermissions.includes('UpgradeSchema'),
     canEditTree: rawPermissions.includes('EditTree'),
     canManageBackups: rawPermissions.includes('ManageBackups'),
+    canReviewChanges: rawPermissions.includes('ReviewChanges'),
     // Granted to server Administrators only, not Owners - used to gate
     // server-wide actions like creating a new tree.
     canViewOtherTree: rawPermissions.includes('ViewOtherTree'),

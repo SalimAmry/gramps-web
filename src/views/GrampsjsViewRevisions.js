@@ -45,7 +45,7 @@ import {GrampsjsView} from './GrampsjsView.js'
 import {GrampsjsStaleDataMixin} from '../mixins/GrampsjsStaleDataMixin.js'
 import {apiVersionAtLeast} from '../util.js'
 
-const changeIcons = {
+export const changeIcons = {
   Person_0: mdiAccountPlus,
   Family_0: mdiAccountMultiplePlus,
   Event_0: mdiCalendarPlus,

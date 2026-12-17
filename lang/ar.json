@@ -565,5 +565,14 @@
     "Send welcome e-mail": "إرسال بريد ترحيبي",
     "Welcome e-mail sent": "تم إرسال البريد الترحيبي",
     "All users": "جميع المستخدمين",
-    "This note is also attached to other objects. Your changes will show there too.": "هذه الملاحظة مرفقة أيضًا بكائنات أخرى. ستظهر تغييراتك هناك أيضًا."
+    "This note is also attached to other objects. Your changes will show there too.": "هذه الملاحظة مرفقة أيضًا بكائنات أخرى. ستظهر تغييراتك هناك أيضًا.",
+    "Changes to review": "تغييرات للمراجعة",
+    "Changes made by relatives that nobody has reviewed yet. Keep a change to take it off this list, or open it to see the details and undo it.": "تغييرات أجراها الأقارب ولم يراجعها أحد بعد. أبقِ التغيير لإزالته من هذه القائمة، أو افتحه لرؤية التفاصيل والتراجع عنه.",
+    "Changes by": "تغييرات من",
+    "Editors and contributors": "المحررون والمساهمون",
+    "Contributors only": "المساهمون فقط",
+    "Keep all on this page": "إبقاء كل ما في هذه الصفحة",
+    "Nothing to review": "لا شيء للمراجعة",
+    "Keep": "إبقاء",
+    "Review or undo": "مراجعة أو تراجع"
 }
