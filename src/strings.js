@@ -229,7 +229,6 @@ export const grampsStrings = [
   'Citations with <count> media',
   'Citations',
   'City',
-  'Civil Union',
   'Columns',
   'Clear',
   'Clear _All',

@@ -58,7 +58,6 @@ const TYPE_STRINGS = {
   FamilyRelType: {
     0: 'Married',
     1: 'Unmarried',
-    2: 'Civil Union',
     3: 'Unknown',
     4: 'Custom',
   },
